@@ -1,36 +1,24 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "Strata-plugins",
-  "description": "Official Strata plugin marketplace — persistent memory for AI assistants. One MCP server, local-first, runs on a Raspberry Pi.",
-  "homepage": "https://github.com/agenerationforwordz-tech/strata",
-  "maintainer": {
+  "description": "Official Strata plugin marketplace — persistent memory for AI assistants, runs locally, one-command install.",
+  "owner": {
     "name": "Christian Mitchell",
     "email": "agenerationforwordz@gmail.com"
   },
   "plugins": [
     {
       "name": "strata",
-      "source": {
-        "source": "github",
-        "repo": "agenerationforwordz-tech/strata"
-      },
       "description": "Persistent memory for AI assistants. Runs locally on your machine. Your AI finally remembers what you talked about yesterday — every decision, debugging session, and architecture debate. Multi-agent identity, per-agent permissions, MCP kill switch, 3D constellation viewer, optional SQLCipher encryption at rest. Works on a Raspberry Pi.",
-      "keywords": [
-        "memory",
-        "persistent-memory",
-        "long-term-memory",
-        "across-sessions",
-        "context",
-        "ai-memory",
-        "local-first",
-        "self-hosted",
-        "mcp-server",
-        "semantic-search",
-        "raspberry-pi",
-        "multi-agent",
-        "privacy"
-      ],
+      "version": "2.1.0",
+      "author": {
+        "name": "Christian Mitchell",
+        "email": "agenerationforwordz@gmail.com"
+      },
+      "source": "./plugins/strata",
       "category": "productivity",
-      "license": "PolyForm-Noncommercial-1.0.0"
+      "homepage": "https://github.com/agenerationforwordz-tech/strata",
+      "strict": false
     }
   ]
 }

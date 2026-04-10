@@ -1,0 +1,9 @@
+{
+  "strata": {
+    "type": "http",
+    "url": "${STRATA_URL}",
+    "headers": {
+      "X-API-Key": "${STRATA_API_KEY}"
+    }
+  }
+}
