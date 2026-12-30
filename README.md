@@ -16,10 +16,26 @@ Then install Strata:
 claude plugin install strata@Strata-plugins
 ```
 
-During installation you'll be prompted for two things:
+The plugin reads two environment variables. Set both before you start Claude Code:
 
-- **`strata_url`** — the URL of your Strata server (e.g. `http://localhost:4320/mcp` for a local install, or `https://your-server.example.com/mcp` for a remote one)
-- **`strata_api_key`** — an agent API key. Create one in the admin panel at `http://your-strata-server/admin/agents` and paste it here.
+- **`STRATA_URL`**: the URL of your Strata server. For a local install this is `http://localhost:4320/mcp`.
+- **`STRATA_API_KEY`**: an agent key. Log in at `http://localhost:4320/dashboard`, then create one at `http://localhost:4320/admin/agents`.
+
+Mac or Linux:
+
+```bash
+export STRATA_URL="http://localhost:4320/mcp"
+export STRATA_API_KEY="your-agent-key"
+```
+
+Windows PowerShell:
+
+```powershell
+[Environment]::SetEnvironmentVariable('STRATA_URL', 'http://localhost:4320/mcp', 'User')
+[Environment]::SetEnvironmentVariable('STRATA_API_KEY', 'your-agent-key', 'User')
+```
+
+Open a new terminal and start Claude Code. Run `claude mcp list` to check the connection.
 
 That's it. Your AI now has persistent memory across every session.
 
